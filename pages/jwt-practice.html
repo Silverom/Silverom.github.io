@@ -134,11 +134,12 @@ function generateToken(user) {
                 <p>Для упрощения работы с JWT в разных языках программирования существуют готовые библиотеки. Вот самые популярные из них:</p>
                 
                 <table class="bordered striped">
+                    <caption>Популярные библиотеки для работы с JWT в разных языках программирования</caption>
                     <thead>
                         <tr>
-                            <th>Язык программирования</th>
-                            <th>Библиотека</th>
-                            <th>Особенности</th>
+                            <th scope="col">Язык программирования</th>
+                            <th scope="col">Библиотека</th>
+                            <th scope="col">Особенности</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -204,7 +205,7 @@ function generateToken(user) {
 
                 <div class="message warning">
                     <strong>Частые ошибки при работе с JWT:</strong>
-                    <ul style="margin-top: 0.5rem; margin-bottom: 0;">
+                    <ul class="message__note">
                         <li><strong>Использование слабого секретного ключа.</strong> Ключ должен быть длинным (минимум 256 бит для HS256) и случайным.</li>
                         <li><strong>Отсутствие проверки срока действия (<code>exp</code>).</strong> Всегда проверяйте, не истёк ли токен, на сервере.</li>
                         <li><strong>Хранение чувствительных данных в Payload.</strong> Помните: Payload только закодирован, любой может его прочитать.</li>
@@ -228,7 +229,7 @@ function generateToken(user) {
                     <h3 class="h5">О сайте</h3>
                     <p class="small">Учебный проект, посвящённый современным методам аутентификации и авторизации в веб-приложениях.</p>
                     <p class="small"><strong>Автор:</strong> Ломов Р.В.</p>
-                    <p class="small"><strong>Группа:</strong> 835</p>
+                    <p class="small"><strong>Группа:</strong> 335</p>
                     <p class="small"><strong>Год:</strong> 2026</p>
                 </div>
 
