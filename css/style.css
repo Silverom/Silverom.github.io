@@ -550,6 +550,16 @@ figure figcaption {
     }
 
     .sidebar {
-    box-sizing: border-box;
-    padding-left: 1rem;
-}
+        box-sizing: border-box;
+        padding-left: 1rem;
+    }
+    .search-reset-btn {
+        display: none;
+    }
+
+    .search-result-text {
+        margin-top: 0.5rem;
+    }
+    .search-reset-btn--visible {
+        display: block !important;
+    }

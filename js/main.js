@@ -23,7 +23,7 @@ function clearHighlights() {
         parent.replaceChild(document.createTextNode(mark.textContent), mark);
         parent.normalize();
     });
-    if (searchReset) searchReset.style.display = 'none';
+    if (searchReset) searchReset.classList.remove('search-reset-btn--visible');
     if (searchResult) searchResult.textContent = '';
 }
 
@@ -68,7 +68,7 @@ if (searchForm && mainContent) {
             }
             const count = document.querySelectorAll('mark.search-highlight').length;
             if (searchResult) searchResult.textContent = `Найдено: ${count}`;
-            if (searchReset) searchReset.style.display = 'block';
+            if (searchReset) searchReset.classList.add('search-reset-btn--visible');
         } else {
             if (searchResult) searchResult.textContent = 'Ничего не найдено';
         }
