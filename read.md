@@ -12,8 +12,8 @@ Kube
 
 ## Прямая ссылка на работающий сайт на GitHub Pages
 
-https://silverom.github.io/web_sait/
+https://silverom.github.io/
 
 ## Ссылка на репозиторий GitHub с исходным кодом
 
-https://github.com/Silverom/web_sait
+https://github.com/Silverom/Silverom.github.io
