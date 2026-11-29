@@ -442,34 +442,18 @@ main figure {
 }
 
 .diagram-image {
-    width: 1400px !important;
-    max-width: none !important;
-    height: auto !important;
-    display: block !important;
-    margin: 0 auto 0 -200px !important; 
-}
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}   
 
 figure figcaption {
     margin-top: 0.5rem;
     text-align: center;
 }
 
-/* ============================================
-   АДАПТИВНОСТЬ ИЗОБРАЖЕНИЙ ДЛЯ МОБИЛЬНЫХ
-   ============================================ */
-
-@media (max-width: 768px) {
-    .diagram-image {
-        width: 100% !important;
-        max-width: 100% !important;
-        height: auto !important;
-        margin: 0 auto !important;
-    }
-    
-    main figure {
-        overflow-x: hidden !important;
-    }
-}
 
 /* ============================================
    ИСПРАВЛЕНИЕ ОШИБОК ОБНАРУЖЕННЫХ В РЕВЬЮ
@@ -549,10 +533,10 @@ figure figcaption {
         border-radius: 2px;
     }
 
-    .sidebar {
-        box-sizing: border-box;
-        padding-left: 1rem;
+    .sidebar-block {
+        margin-left: 1rem;
     }
+    
     .search-reset-btn {
         display: none;
     }
@@ -560,6 +544,22 @@ figure figcaption {
     .search-result-text {
         margin-top: 0.5rem;
     }
+    
     .search-reset-btn--visible {
         display: block !important;
     }
+    @media (max-width: 900px) {
+    .row {
+        flex-wrap: wrap;
+    }
+    
+    .col-9, .col-3 {
+        width: 100% !important;
+        margin-left: 0 !important;
+    }
+    
+    .sidebar {
+        margin-top: 2rem;
+        margin-left: 0;
+    }
+}
